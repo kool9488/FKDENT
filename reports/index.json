@@ -1,0 +1,29 @@
+{
+  "colorPalette": "electric-blue",
+  "glassSurfaces": false,
+  "entries": [
+    {
+      "id": "20260423-223453-d1xx",
+      "title": "Furry Fluffy Fur",
+      "commanders": [
+        "Furry Fluffy Fur"
+      ],
+      "dateStart": "2026-04-23T14:34:53.000Z",
+      "dateEnd": "2026-04-24T13:23:13.000Z",
+      "dateLabel": "4/23/2026, 10:34:53 PM - 4/24/2026, 9:23:13 PM",
+      "url": "https://kool9488.github.io/FKDENT/?report=20260423-223453-d1xx",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 33
+      }
+    }
+  ]
+}
